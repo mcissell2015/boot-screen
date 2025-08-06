@@ -1,0 +1,34 @@
+body {
+  background-color: black;
+}
+.logo {
+  width: 100px;
+  position: absolute;
+  left: 47%;
+  top: 35%;
+}
+.loader {
+  width: 35px;
+  height: 35px;
+  border: 7px solid transparent;
+  border-top: 7px solid white;
+  border-radius: 50%;
+  position: absolute;
+  left: 49%;
+  top: 52%;
+  animation: spin 1s steps(800) infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+h4 {
+  color: gray;
+  position: absolute;
+  bottom: -13px;
+  left: 46.7%;
+}
+h2 {
+  color: white;
+}
